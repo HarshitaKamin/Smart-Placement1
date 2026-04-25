@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Placement System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Smart Placement System</h1>
+
+<div class="form-box">
+    <input type="text" id="name" placeholder="Student Name">
+    <input type="text" id="company" placeholder="Company Name">
+    <input type="text" id="role" placeholder="Role">
+    <input type="number" id="cgpa" placeholder="CGPA">
+
+    <select id="status">
+        <option value="Placed">Placed</option>
+        <option value="Not Placed">Not Placed</option>
+    </select>
+
+    <button onclick="submitData()">Submit</button>
+</div>
+
+<button onclick="loadData()">Load Data</button>
+
+<input type="text" id="searchBox" placeholder="Search..." onkeyup="searchData()">
+
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Company</th>
+            <th>Role</th>
+            <th>CGPA</th>
+            <th>Status</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody id="tableBody"></tbody>
+</table>
+
+<h2>Dashboard</h2>
+
+<div class="dashboard">
+    <div class="card">Total: <span id="total"></span></div>
+    <div class="card">Placed: <span id="placed"></span></div>
+    <div class="card">Not Placed: <span id="notPlaced"></span></div>
+</div>
+
+<canvas id="chart"></canvas>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
